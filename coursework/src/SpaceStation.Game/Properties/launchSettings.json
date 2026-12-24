@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "Игра": {
+      "commandName": "Project"
+    },
+    "Показательная партия": {
+      "commandName": "Project",
+      "commandLineArgs": "--demo 7"
+    }
+  }
+}

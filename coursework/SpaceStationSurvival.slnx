@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="src/SpaceStation.Game/SpaceStation.Game.csproj" />
+  <Project Path="src/SpaceStation.Core/SpaceStation.Core.csproj" />
+  <Project Path="tests/SpaceStation.Tests/SpaceStation.Tests.csproj" />
+</Solution>
