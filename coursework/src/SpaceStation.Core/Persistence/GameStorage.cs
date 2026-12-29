@@ -93,9 +93,16 @@ public static class SaveMapper
         foreach ((Survivor survivor, SurvivorData saved) in crew.Zip(data.Crew))
         {
             BaseModule? module = modules.Find(item => item.Serial == saved.WorksIn);
-            if (module is not null)
+            if (module is null)
             {
-                station.Assign(survivor, new WorkIn(module));
+                continue;
+            }
+
+            // Отсек могли разрушить уже после назначения: тогда выживший остаётся без задания
+            var work = new WorkIn(module);
+            if (station.WhyCannotAssign(survivor, work) is null)
+            {
+                station.Assign(survivor, work);
             }
         }
 

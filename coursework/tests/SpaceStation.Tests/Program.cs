@@ -190,6 +190,14 @@ runner.Run("Сохранение и загрузка: партия продол�
         Check.Equal(original.Outcome, restored.Outcome, "исход");
         Check.Equal(original.Station.Stock, restored.Station.Stock, "припасы");
         Check.Equal(original.Journal.Entries.Count, restored.Journal.Entries.Count, "записей в журнале");
+
+        // Отсек разрушили, пока в нём работали: сохранение всё равно открывается
+        GameSession damaged = NewSession();
+        damaged.Assign(damaged.Station.Crew[0], new WorkIn(damaged.Station.LifeSupport));
+        damaged.Station.LifeSupport.TakeDamage(1000);
+        storage.Save(SaveMapper.ToData(damaged, random));
+        (GameSession reopened, _) = SaveMapper.FromData(storage.Load(), new Journal());
+        Check.True(reopened.Station.Crew[0].Assignment is Rest, "работник разрушенного отсека свободен");
     }
     finally
     {
