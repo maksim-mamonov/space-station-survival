@@ -1,0 +1,117 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="crew" />
+    <Filter Include="engine" />
+    <Filter Include="events" />
+    <Filter Include="modules" />
+    <Filter Include="persistence" />
+    <Filter Include="ships" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\core\crew\assignment.hpp">
+      <Filter>crew</Filter>
+    </ClInclude>
+    <ClCompile Include="src\core\crew\expedition.cpp">
+      <Filter>crew</Filter>
+    </ClCompile>
+    <ClInclude Include="src\core\crew\expedition.hpp">
+      <Filter>crew</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\crew\ration_policy.hpp">
+      <Filter>crew</Filter>
+    </ClInclude>
+    <ClCompile Include="src\core\crew\survivor.cpp">
+      <Filter>crew</Filter>
+    </ClCompile>
+    <ClInclude Include="src\core\crew\survivor.hpp">
+      <Filter>crew</Filter>
+    </ClInclude>
+    <ClCompile Include="src\core\engine\auto_player.cpp">
+      <Filter>engine</Filter>
+    </ClCompile>
+    <ClInclude Include="src\core\engine\auto_player.hpp">
+      <Filter>engine</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\engine\difficulty.hpp">
+      <Filter>engine</Filter>
+    </ClInclude>
+    <ClCompile Include="src\core\engine\game_session.cpp">
+      <Filter>engine</Filter>
+    </ClCompile>
+    <ClInclude Include="src\core\engine\game_session.hpp">
+      <Filter>engine</Filter>
+    </ClInclude>
+    <ClCompile Include="src\core\engine\station_factory.cpp">
+      <Filter>engine</Filter>
+    </ClCompile>
+    <ClInclude Include="src\core\engine\station_factory.hpp">
+      <Filter>engine</Filter>
+    </ClInclude>
+    <ClCompile Include="src\core\events\game_events.cpp">
+      <Filter>events</Filter>
+    </ClCompile>
+    <ClInclude Include="src\core\events\game_events.hpp">
+      <Filter>events</Filter>
+    </ClInclude>
+    <ClCompile Include="src\core\game_random.cpp" />
+    <ClInclude Include="src\core\game_random.hpp" />
+    <ClInclude Include="src\core\journal.hpp" />
+    <ClCompile Include="src\core\modules\base_module.cpp">
+      <Filter>modules</Filter>
+    </ClCompile>
+    <ClInclude Include="src\core\modules\base_module.hpp">
+      <Filter>modules</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\modules\i_activatable.hpp">
+      <Filter>modules</Filter>
+    </ClInclude>
+    <ClCompile Include="src\core\modules\production_modules.cpp">
+      <Filter>modules</Filter>
+    </ClCompile>
+    <ClInclude Include="src\core\modules\production_modules.hpp">
+      <Filter>modules</Filter>
+    </ClInclude>
+    <ClCompile Include="src\core\modules\service_modules.cpp">
+      <Filter>modules</Filter>
+    </ClCompile>
+    <ClInclude Include="src\core\modules\service_modules.hpp">
+      <Filter>modules</Filter>
+    </ClInclude>
+    <ClCompile Include="src\core\persistence\game_storage.cpp">
+      <Filter>persistence</Filter>
+    </ClCompile>
+    <ClInclude Include="src\core\persistence\game_storage.hpp">
+      <Filter>persistence</Filter>
+    </ClInclude>
+    <ClCompile Include="src\core\ships\pirate_ship.cpp">
+      <Filter>ships</Filter>
+    </ClCompile>
+    <ClInclude Include="src\core\ships\pirate_ship.hpp">
+      <Filter>ships</Filter>
+    </ClInclude>
+    <ClCompile Include="src\core\ships\rescue_shuttle.cpp">
+      <Filter>ships</Filter>
+    </ClCompile>
+    <ClInclude Include="src\core\ships\rescue_shuttle.hpp">
+      <Filter>ships</Filter>
+    </ClInclude>
+    <ClCompile Include="src\core\ships\ship.cpp">
+      <Filter>ships</Filter>
+    </ClCompile>
+    <ClInclude Include="src\core\ships\ship.hpp">
+      <Filter>ships</Filter>
+    </ClInclude>
+    <ClCompile Include="src\core\ships\trader_ship.cpp">
+      <Filter>ships</Filter>
+    </ClCompile>
+    <ClInclude Include="src\core\ships\trader_ship.hpp">
+      <Filter>ships</Filter>
+    </ClInclude>
+    <ClCompile Include="src\core\space_station.cpp" />
+    <ClInclude Include="src\core\space_station.hpp" />
+    <ClInclude Include="src\core\station_errors.hpp" />
+    <ClCompile Include="src\core\supplies.cpp" />
+    <ClInclude Include="src\core\supplies.hpp" />
+  </ItemGroup>
+</Project>
